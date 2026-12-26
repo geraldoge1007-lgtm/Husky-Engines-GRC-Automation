@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+out/
+evidence/
+.env
+*.tfstate*
+.terraform/
+*.tfplan
+*.tfvars
+!*.example.tfvars

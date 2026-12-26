@@ -1,0 +1,5 @@
+# Keep source and fixtures byte-stable across Linux and Windows.
+* text=auto eol=lf
+
+# Packaged evidence is checked against SHA-256 manifests. Never normalize it.
+sample-output/** -text whitespace=cr-at-eol
