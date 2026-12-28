@@ -48,6 +48,29 @@ My portfolio focuses on practical GRC engineering projects that demonstrate how 
 
 A **simulation-only** continuous-compliance project based on *Husky Engines End-to-End GRC Engineering Project*, Empire State Assurance Agency, 53 pages. All 10 risk records, 10 control domains and 8 lifecycle stages are represented. No authorized enterprise systems or production credentials are required. Nothing deploys vehicle software or cloud resources.
 
+## Husky Engines Case Study
+
+**Difficulty level — Advanced**
+
+Husky Engines is a fictional autonomous vehicle company with global operations. Its vehicles haul freight and medical shipments. It serves government customers and sells autonomous driving systems to fleets overseas. The company needs to know which commitments it can stand behind while keeping the business moving.
+
+### Your assignment
+
+Empire State Assurance Agency has hired you to help Husky Engines understand what it owes its customers, contractors, and other stakeholders and close the gaps you find. Interim CEO Marcus Hale wants to know what you’d fix first and how you’d prove the fix works. You have room for one hire and about $150,000 for tools. AI development must continue while you work.
+
+Start by mapping what Husky does, what data it handles, and what it has agreed to do. Assess which government contract terms, AI governance obligations, and privacy laws may apply, including HIPAA, PIPEDA, CCPA, and POPIA. Distinguish applicable obligations from stakeholder requests and explain your scope decisions.
+
+**Think like an analyst, build like an engineer, and test like an auditor.** Use the CISO’s priorities as a starting point, then compare them with what you find in the systems and evidence. What would you flag? What would you fix first? What evidence supports your priority and would show that the fix works?
+
+### Choose your role
+
+- **Auditor** — Test whether a control works and document the evidence behind your conclusion.
+- **GRC engineer** — Turn a policy requirement into an automated control check.
+- **Analyst** — Examine the evidence and prioritize the risks that need attention first.
+- **Security engineer** — Build and test a fix for a gap you uncover.
+
+Choose what to investigate and what to deliver. Keep the stakes in view. If an unmanned truck carrying a medical shipment failed or behaved unexpectedly on the highway, what would you do, and which controls and evidence would you rely on?
+
 ## Quick start (Windows PowerShell)
 
 Extract the ZIP, open its inner `husky-engines-grc-automation` folder in VS Code, then open a PowerShell terminal in that folder. Install Python 3.12 first. No activation or execution-policy changes required.
